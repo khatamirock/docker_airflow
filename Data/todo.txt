@@ -1,0 +1,3 @@
+1. if any other extra cols gotten into json how to detect that using xcom
+2. say in excel we got 1,10 rows, next day more data arrives 11-20
+then how to update them accordingly ( uknow that we cant just again push 1-20 data doing extra work )
