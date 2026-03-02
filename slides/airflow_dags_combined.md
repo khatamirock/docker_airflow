@@ -1090,11 +1090,9 @@ branch_task >> [task_0, task_1]
 
 This is the cleanest part of the DAG — the orchestration block reads like a spec.
 
-## Image Placeholders
+## Active Table in Xcom
 
-> [INSERT: Airflow UI graph showing dual-path DAG, one path Success (green), other Skipped (pink)]
-
-> [INSERT: XCom tab showing `active_table` = `'ride_request'` or `'customer'`]
+![b](./imgs/active_tablw.png)
 
 </div>
 </div>

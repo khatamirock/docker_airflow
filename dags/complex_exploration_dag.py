@@ -7,8 +7,7 @@ from datetime import datetime, timedelta
 import random
 import os
 
-# Define the directory where scripts are located
-# This assumes 'scripts' is at the same level as 'dags' or similar structure
+
 SCRIPTS_DIR = os.path.join(os.path.dirname(__file__), '..', 'scripts')
 
 
@@ -65,7 +64,7 @@ with DAG(
     failure_handler = BashOperator(
         task_id='handle_failure',
         bash_command='echo "ALERT: The risky task failed! Running emergency cleanup..."',
-        trigger_rule='all_failed', # Only runs if parents failed
+        trigger_rule='all_failed',                 # Only runs if parents failed
     )
 
     # Runs ONLY if the risky task succeeds.
